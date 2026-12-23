@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美传奇永久免费_天美传奇永久免费官网_永久免费畅玩天美传奇</title>
+<meta name="description" content="天美传奇永久免费官方网站，提供天美传奇永久免费下载、职业解析、装备攻略与版本资讯，零门槛体验经典传奇玩法。">
+<meta name="keywords" content="天美传奇永久免费,天美传奇永久免费官网,传奇永久免费">
+<meta name="theme-color" content="#123a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f7a8c;
+  --brand-deep:#0b3d4f;
+  --brand-light:#3fb6c4;
+  --accent:#e8a33d;
+  --ink:#17262e;
+  --ink-soft:#4a5d67;
+  --bg:#f3f8fa;
+  --bg-alt:#e7f1f4;
+  --card:#ffffff;
+  --line:#d5e4e9;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(11,61,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 62%,var(--brand-light) 100%);
+  color:#fff;padding:4.5rem 1.2rem 3.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.32),transparent 48%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero p{color:rgba(255,255,255,.9);font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:none;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#22303a;box-shadow:0 8px 20px rgba(232,163,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#f0b355;color:#22303a}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div{min-width:5.5rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--accent)}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.8)}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.28);
+  border:3px solid rgba(255,255,255,.25);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* shared section */
+.section{max-width:1200px;margin:0 auto;padding:3.4rem 1.2rem}
+.section-head{margin-bottom:1.8rem;max-width:44rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep);
+  line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--bg-alt);padding:.28rem .75rem;border-radius:999px;margin-bottom:.75rem;
+}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(11,61,79,.16);border-color:var(--brand-light)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.6rem;
+}
+
+/* class filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.class-card{display:flex;gap:1rem;align-items:flex-start;flex-direction:column}
+.class-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.class-card .meta{font-size:.82rem;color:var(--brand);font-weight:700}
+.class-card.hidden{display:none}
+.class-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .85rem;font-size:.83rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.mini-btn.liked{background:#fdeaea;border-color:#e8a3a3;color:#b54444}
+.mini-btn.saved{background:#eef6d9;border-color:#bcd47a;color:#5f7d1d}
+
+/* guide / article list */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.4rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:var(--brand-light);transform:translateX(4px)}
+.article-item h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-deep)}
+.article-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.article-date{font-size:.82rem;color:var(--brand);font-weight:700;white-space:nowrap}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(11,61,79,.16)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.15rem 1.3rem 1.35rem}
+.news-body .tag{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:1px}
+.news-body h3{margin:.35rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep);line-height:1.45}
+.news-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* search */
+.search-wrap{
+  display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap;
+}
+.search-wrap input{
+  flex:1 1 16rem;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,122,140,.14)}
+.search-wrap button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.65rem 1.4rem;font-weight:700;cursor:pointer;font-size:.95rem;
+}
+.search-wrap button:hover{background:var(--brand-deep)}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+mark{background:#fdf0d0;color:var(--ink);padding:0 2px;border-radius:3px}
+
+/* faq */
+.faq-item{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+  margin-bottom:.75rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* download steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.8rem 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.3fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 44px rgba(11,61,79,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.96rem}
+.cta-band .btn-primary{background:var(--accent);color:#22303a}
+
+/* footer */
+.site-footer{background:#0c2b36;color:#b9d3da;padding:2.6rem 1.2rem 1.4rem;margin-top:3rem}
+.footer-inner{
+  max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem;line-height:1.7}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#b9d3da}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{
+  max-width:1200px;margin:2rem auto 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.83rem;color:#8fb3bd;text-align:center;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(11,61,79,.35);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12323d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(11,61,79,.12);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .hero{padding:3rem 1.1rem 2.6rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:2.4rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      天美传奇永久免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌概览</a></li>
+        <li><a href="#classes">职业玩法</a></li>
+        <li><a href="#guides">攻略精选</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">CLASSIC · 永久免费</span>
+        <h1>天美传奇永久免费，经典玩法一次畅玩</h1>
+        <p>天美传奇永久免费面向所有传奇玩家开放，主打无门槛上手、长期可玩的经典战斗体验。从三职业技能到沙城争夺，从日常活动到公会协作，天美传奇永久免费始终保持稳定的版本节奏与清晰的成长路线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载方式</a>
+          <a class="btn btn-ghost" href="#classes">了解职业玩法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3大</strong><span>经典职业</span></div>
+          <div><strong>24小时</strong><span>运营维护</span></div>
+          <div><strong>0元</strong><span>入场门槛</span></div>
+          <div><strong>2026</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="天美传奇永久免费玩家在电脑前体验经典传奇战斗场景" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-head">
+      <span class="eyebrow">品牌概览</span>
+      <h2>关于天美传奇永久免费：为什么它能长期留在玩家列表里</h2>
+      <p>天美传奇永久免费并不是一次性的短期活动，而是围绕经典传奇玩法持续打磨的长期项目。本文从战斗节奏、成长曲线和社区氛围三个角度，说明它值得反复体验的原因。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">战</div>
+        <h3>节奏紧凑的战斗</h3>
+        <p>天美传奇永久免费保留了技能极短的冷却与前摇，野外遭遇战与小规模团战都在几十秒内分出结果。走位、卡位和集火顺序决定胜负，操作感清晰，不需要长时间堆叠属性才能参与战斗。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">路</div>
+        <h3>清晰可预期的成长</h3>
+        <p>主线任务、日常悬赏与副本掉落构成三条并行的成长线，玩家每天投入半小时也能看到等级与装备的实质变化。天美传奇永久免费取消了隐藏氪金门槛，装备获取主要依靠参与度，成长预期稳定。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">盟</div>
+        <h3>活跃的公会生态</h3>
+        <p>公会系统覆盖集结、捐献、攻城与互助加成，晚间时段常有固定活动。天美传奇永久免费鼓励新人通过公会任务快速融入，老玩家带新人的反馈同样计入公会贡献，社区氛围相对友好。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="classes">
+    <div class="section-head">
+      <span class="eyebrow">职业玩法</span>
+      <h2>三大职业方向解析：天美传奇永久免费怎么选职业</h2>
+      <p>天美传奇永久免费延续战士、法师、道士三职业框架，但在技能衔接与团队定位上做了细化。点击下方标签筛选你感兴趣的职业方向，查看对应的强度曲线与上手建议。</p>
+    </div>
+    <div class="filter-bar" role="tablist" aria-label="职业筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部职业</button>
+      <button class="chip" data-filter="warrior" role="tab" aria-selected="false">战士</button>
+      <button class="chip" data-filter="mage" role="tab" aria-selected="false">法师</button>
+      <button class="chip" data-filter="taoist" role="tab" aria-selected="false">道士</button>
+    </div>
+    <div class="grid grid-3" id="classGrid">
+      <article class="card class-card" data-cat="warrior">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" alt="天美传奇永久免费战士职业近战冲锋与重甲造型" loading="lazy" width="600" height="338">
+        <div>
+          <span class="meta">近战 · 前排承伤</span>
+          <h3>战士：正面推进的核心</h3>
+          <p>战士依靠高生命值与突进技能打开局面，是攻城战与副本拉怪的主力。前期练级速度中等，40级后装备成型明显，PK中擅长贴身压制。天美传奇永久免费为战士提供了多段位移技能，追击与撤退都更灵活。</p>
+          <div class="class-actions">
+            <button class="mini-btn like-btn" data-count="128">点赞 <span>128</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card class-card" data-cat="mage">
+        <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=600&q=80" alt="天美传奇永久免费法师职业群体范围技能施放画面" loading="lazy" width="600" height="338">
+        <div>
+          <span class="meta">远程 · 群体输出</span>
+          <h3>法师：清怪效率的天花板</h3>
+          <p>法师凭借范围技能在刷怪与团战中占据优势，但生存能力偏低，需要依赖走位与护盾。天美传奇永久免费为法师调整了蓝耗曲线，连续群攻的时间更长，适合喜欢高效清理地图的玩家。</p>
+          <div class="class-actions">
+            <button class="mini-btn like-btn" data-count="96">点赞 <span>96</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card class-card" data-cat="taoist">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="天美传奇永久免费道士职业召唤与治疗辅助战斗场景" loading="lazy" width="600" height="338">
+        <div>
+          <span class="meta">辅助 · 召唤续航</span>
+          <h3>道士：团队续航的保障</h3>
+          <p>道士拥有召唤兽、治疗与减益技能，单人升级稳定，团队价值突出。天美传奇永久免费为道士的召唤兽增加了独立成长属性，长时间战斗中的持续伤害更可观，是公会战里不可或缺的支撑位。</p>
+          <div class="class-actions">
+            <button class="mini-btn like-btn" data-count="143">点赞 <span>143</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="guides">
+    <div class="section-head">
+      <span class="eyebrow">攻略精选</span>
+      <h2>天美传奇永久免费攻略：从新手期到沙城争夺</h2>
+      <p>持续更新中的实务攻略，覆盖开荒、装备、技能搭配与团队配合。使用下方搜索框可按关键词过滤内容，输入“开荒”“技能”或“沙城”试试看。</p>
+    </div>
+    <div class="search-wrap">
+      <input type="search" id="guideSearch" placeholder="搜索攻略关键词，例如：开荒、技能、装备、沙城" aria-label="搜索攻略">
+      <button type="button" id="guideSearchBtn">搜索</button>
+    </div>
+    <div class="article-list" id="articleList">
+      <article class="article-item">
+        <div>
+          <h3>新手开荒路线：前七天如何稳定提升</h3>
+          <p>天美传奇永久免费的新手期重点在于主线推进与装备替换节奏。建议优先完成主线至30级，再配合日常悬赏积累强化材料，避免过早投入资源在过渡装备上。</p>
+        </div>
+        <span class="article-date">2026-11-28</span>
+      </article>
+      <article class="article-item">
+        <div>
+          <h3>技能加点思路：三职业的优先级排序</h3>
+          <p>天美传奇永久免费的技能点有限，核心输出技能与位移技能应当优先点满。战士侧重突进与破防，法师侧重群攻与护盾，道士则优先召唤与治疗，剩余点数再补功能技能。</p>
+        </div>
+        <span class="article-date">2026-11-21</span>
+      </article>
+      <article class="article-item">
+        <div>
+          <h3>装备强化与洗炼：性价比最高的顺序</h3>
+          <p>强化材料在中期开始紧缺，建议先强化武器与护手，再考虑防具。天美传奇永久免费的洗炼系统可保留目标词条，低等级阶段不必频繁洗炼，等装备阶位稳定后再集中投入。</p>
+        </div>
+        <span class="article-date">2026-11-15</span>
+      </article>
+      <article class="article-item">
+        <div>
+          <h3>沙城争夺实战：团战站位与集火目标</h3>
+          <p>沙城战的核心是控制入口与集火治疗位。天美传奇永久免费的攻城战中，战士负责卡住通道，法师在后排放置范围技能封锁路线，道士持续保障前排血量，团队语音沟通能显著提高效率。</p>
+        </div>
+        <span class="article-date">2026-11-08</span>
+      </article>
+      <article class="article-item">
+        <div>
+          <h3>日常时间规划：上班族也能跟上的节奏</h3>
+          <p>每天投入四十分钟即可完成主线、悬赏与公会捐献。天美传奇永久免费的活动时段覆盖午间与晚间，玩家可以根据自己的时间选择参与，不必为了在线时长而牺牲休息。</p>
+        </div>
+        <span class="article-date">2026-10-30</span>
+      </article>
+      <article class="article-item">
+        <div>
+          <h3>交易与资源管理：避免踩坑的几条经验</h3>
+          <p>天美传奇永久免费的交易体系以游戏内资源流通为主，建议保留稀有材料等待活动期兑换。背包管理上，及时分解低阶装备换取强化石，可以明显缓解空间压力。</p>
+        </div>
+        <span class="article-date">2026-10-22</span>
+      </article>
+    </div>
+    <p class="empty-tip" id="searchEmpty" hidden>没有找到匹配的攻略，试试“开荒”“技能”“装备”“沙城”等关键词。</p>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head">
+      <span class="eyebrow">版本资讯</span>
+      <h2>天美传奇永久免费近期动态与版本更新</h2>
+      <p>记录天美传奇永久免费在平衡性调整、活动安排与系统优化方面的最新动向，帮助玩家提前规划资源与时间。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80" alt="天美传奇永久免费冬季版本更新公告配图" loading="lazy" width="700" height="394">
+        <div class="news-body">
+          <span class="tag">版本更新</span>
+          <h3>冬季平衡性调整：战士突进冷却缩短</h3>
+          <p>本次调整降低了战士突进技能的冷却时间，同时小幅提升法师护盾的吸收上限。天美传奇永久免费团队表示，调整目标是让三个职业在团战中的贡献更加均衡，后续将持续观察实战数据。</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=80" alt="天美传奇永久免费周末双倍活动与公会集结场景" loading="lazy" width="700" height="394">
+        <div class="news-body">
+          <span class="tag">活动安排</span>
+          <h3>周末双倍经验开启，公会集结奖励同步提升</h3>
+          <p>本周六与周日，天美传奇永久免费将开放限时双倍经验，公会集结任务奖励同步提升。参与集会的玩家可获得额外的强化材料，适合集中冲级或补齐装备短板。</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=80" alt="天美传奇永久免费跨服战场与竞技系统优化说明" loading="lazy" width="700" height="394">
+        <div class="news-body">
+          <span class="tag">系统优化</span>
+          <h3>跨服战场匹配优化，减少等待与实力差距</h3>
+          <p>匹配机制新增分段校验，天美传奇永久免费的跨服战场将优先匹配综合评分接近的队伍，缩短开战等待时间。同时优化了断线重连的表现，减少网络波动带来的影响。</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=700&q=80" alt="天美传奇永久免费新手引导与客服支持改进介绍" loading="lazy" width="700" height="394">
+        <div class="news-body">
+          <span class="tag">体验改进</span>
+          <h3>新手引导重做，前30级任务流程更顺畅</h3>
+          <p>新版引导将装备替换、技能加点与日常入口整合为清晰的任务链，天美传奇永久免费希望新手在前期就能理解核心玩法，减少因信息分散导致的困惑与流失。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="section-head">
+      <span class="eyebrow">下载安装</span>
+      <h2>获取天美传奇永久免费的四个步骤</h2>
+      <p>天美传奇永久免费支持主流桌面与移动设备，安装流程简洁。按照以下步骤操作，即可完成客户端准备并进入游戏。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>确认设备环境</h3>
+        <p>检查系统版本与可用存储空间，建议预留足够容量用于后续更新与资源缓存。</p>
+      </div>
+      <div class="step">
+        <h3>获取安装文件</h3>
+        <p>通过官方渠道下载天美传奇永久免费客户端，下载完成后校验文件完整性再执行安装。</p>
+      </div>
+      <div class="step">
+        <h3>创建并登录账号</h3>
+        <p>完成账号注册与实名验证后登录，天美传奇永久免费无需付费即可进入服务器。</p>
+      </div>
+      <div class="step">
+        <h3>选择职业开始冒险</h3>
+        <p>跟随引导选择适合的职业，熟悉基础操作后即可加入公会与日常活动中去。</p>
+      </div>
+    </div>
+    <div style="margin-top:2rem">
+      <div class="cta-band">
+        <div>
+          <h2>现在就加入天美传奇永久免费</h2>
+          <p>零门槛入场，与热爱经典传奇的玩家一起并肩作战。打开页面下方导航即可查看职业与攻略内容，随时了解最新版本动态。</p>
+        </div>
+        <a class="btn btn-primary" href="#classes">立即了解职业</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>天美传奇永久免费常见问题解答</h2>
+      <p>关于天美传奇永久免费的入场方式、账号安全与玩法节奏，这里整理了玩家最常提出的问题，点击标题展开查看。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">天美传奇永久免费真的不需要付费吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">天美传奇永久免费的核心玩法全部免费开放，包括主线、日常、副本与公会活动。游戏内存在外观类内容供玩家自行选择，不影响战斗与成长进度，是否参与完全由个人决定。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手应该选择哪个职业更容易上手？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">初次接触天美传奇永久免费的玩家可以优先考虑道士，召唤与治疗机制容错率较高，单人升级也稳定。偏爱正面战斗的玩家可以选择战士，而喜欢大范围输出的玩家更适合法师。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">每天需要投入多少时间才能跟上进度？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">天美传奇永久免费没有强制的在线时长要求。完成主线与日常悬赏大约需要四十分钟，其余活动可按个人时间安排。等级追赶机制也会为回归玩家提供额外的经验加成。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">账号安全方面有哪些建议？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议为天美传奇永久免费账号设置独立密码并绑定手机，避免在公共设备上保存登录信息。如发现异常登录记录，应及时修改密码并联系官方支持渠道核实处理。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上能玩天美传奇永久免费吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。天美传奇永久免费提供移动端版本，操作界面针对触屏做了适配，技能按钮与锁定逻辑都重新布局，日常玩法与桌面端保持数据互通，账号进度可以无缝衔接。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>天美传奇永久免费</h4>
+      <p>天美传奇永久免费以经典传奇玩法为基础，持续提供稳定的版本更新、清晰的成长路线与活跃的公会生态，让每一位玩家都能零门槛体验战斗乐趣。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#intro">品牌概览</a></li>
+        <li><a href="#classes">职业玩法</a></li>
+        <li><a href="#guides">攻略精选</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#download">下载安装</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>玩家支持</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#guides">新手攻略</a></li>
+        <li><a href="#news">更新公告</a></li>
+        <li>服务时间：每日 9:00 - 23:00</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 天美传奇永久免费 官方网站 · 请在合法合规的前提下合理安排游戏时间</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天美传奇永久免费",
+  "url": "https://www.example.com/",
+  "description": "天美传奇永久免费官方网站，提供职业解析、攻略精选、版本资讯与下载安装指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天美传奇永久免费"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/#guides?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 通用 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 职业筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var classCards = document.querySelectorAll('.class-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      classCards.forEach(function(card){
+        if(f === 'all' || card.getAttribute('data-cat') === f){
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已为这个职业点赞'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 攻略搜索过滤 */
+  var guideInput = document.getElementById('guideSearch');
+  var guideBtn = document.getElementById('guideSearchBtn');
+  var articles = document.querySelectorAll('#articleList .article-item');
+  var emptyTip = document.getElementById('searchEmpty');
+  function filterGuides(){
+    var kw = guideInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      if(!kw || text.indexOf(kw) !== -1){
+        item.style.display = '';
+        visible++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  guideBtn.addEventListener('click', filterGuides);
+  guideInput.addEventListener('input', function(){
+    if(guideInput.value.trim() === ''){ filterGuides(); }
+  });
+  guideInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); filterGuides(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
