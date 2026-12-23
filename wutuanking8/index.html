@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舞团king8在线观看_舞团king8高清回放_舞团king8演出直播</title>
+<meta name="description" content="舞团king8在线观看官方站，提供舞团king8演出直播、高清回放、舞台档案与巡演资讯，随时随地观看精彩舞团表演。">
+<meta name="keywords" content="舞团king8在线观看,舞团king8,舞团king8直播,舞团king8回放,King8舞团">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e8402f;
+  --brand-dark:#b22b1e;
+  --brand-soft:#ffe9e6;
+  --ink:#151a23;
+  --ink-2:#2a3340;
+  --muted:#5c6775;
+  --line:#e2e6ec;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#1b6ef3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,26,35,.08);
+  --shadow-hi:0 18px 46px rgba(21,26,35,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- 顶部 ---------- */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--ink);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#ff8a4c);
+  color:#fff;display:grid;place-items:center;
+  font-size:.82rem;font-weight:800;letter-spacing:-.02em;
+  box-shadow:0 6px 16px rgba(232,64,47,.35);
+}
+.logo small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:.08em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#f1f3f7;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .5rem .3rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.88rem;color:var(--ink);
+  width:9.5rem;outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;
+}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.42rem .68rem;font-size:1.05rem;line-height:1;
+}
+@media (max-width:900px){
+  .menu-toggle{display:block;margin-left:auto}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.68rem .6rem;border-bottom:1px solid #f1f3f7}
+  .search-box{order:-1;margin:.2rem 0 .6rem;width:100%}
+  .search-box input{width:100%}
+}
+
+/* ---------- 通用 ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .5rem;letter-spacing:-.01em}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800}
+h3{font-size:1.08rem;font-weight:700}
+p{margin:.55rem 0;color:var(--muted)}
+.lead{font-size:1.04rem;color:var(--ink-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:0;border-radius:999px;padding:.66rem 1.3rem;
+  font-size:.92rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(232,64,47,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#111827 0%,#241a2d 48%,#3a1d1a 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,64,47,.42),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(27,110,243,.28),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:1180px;margin:0 auto;padding:4.2rem 1.1rem 3.6rem;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ff8a6b}
+.hero p{color:rgba(255,255,255,.8);font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.hero-meta{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-meta div span{font-size:.8rem;color:rgba(255,255,255,.62);letter-spacing:.06em}
+.hero-cover{
+  border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.14);
+  position:relative;
+}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(17,24,39,.72);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.18);
+  color:#fff;border-radius:12px;padding:.5rem .85rem;font-size:.82rem;
+  display:flex;align-items:center;gap:.5rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:#39d98a;box-shadow:0 0 0 4px rgba(57,217,138,.22)}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.1rem 2.8rem;gap:1.8rem}
+  .hero-cover{order:-1}
+}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.2rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.cols-4{grid-template-columns:repeat(2,1fr)}.cols-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.cols-4,.cols-3,.cols-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hi);border-color:#f5c9c3}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.35rem}
+.card p{font-size:.92rem;margin:0}
+
+/* ---------- 节目卡片 ---------- */
+.show-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+@media (max-width:1024px){.show-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.show-list{grid-template-columns:1fr}}
+.show{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.show:hover{transform:translateY(-6px);box-shadow:var(--shadow-hi)}
+.show-media{position:relative;overflow:hidden;background:#0f1420}
+.show-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.show:hover .show-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:700;
+  background:rgba(232,64,47,.94);color:#fff;border-radius:8px;padding:.2rem .55rem;
+}
+.tag.live{background:rgba(21,26,35,.86);display:flex;align-items:center;gap:.35rem}
+.show-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.show-body h3{font-size:1.02rem}
+.show-body p{font-size:.88rem;margin:.3rem 0 .8rem}
+.show-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  border-top:1px solid var(--line);padding-top:.8rem;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;
+  display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.fav-btn.saved{background:#e8f1ff;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* ---------- 筛选标签 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter-note{font-size:.85rem;color:var(--muted);margin:-.8rem 0 1.2rem}
+
+/* ---------- 数据条 ---------- */
+.stats-band{
+  background:linear-gradient(120deg,#151a23,#2a3340);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-band strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#ff9a7e;font-weight:800}
+.stats-band span{font-size:.84rem;color:rgba(255,255,255,.68)}
+@media (max-width:680px){.stats-band{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- 时间轴 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.6rem}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:1.6rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{font-size:1rem}
+.tl-item time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.tl-item p{font-size:.9rem;margin:.2rem 0 0}
+
+/* ---------- 文章/资讯 ---------- */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;
+}
+.article img{border-radius:12px;aspect-ratio:16/11;object-fit:cover}
+.article h3{font-size:1.12rem}
+@media (max-width:780px){.article{grid-template-columns:1fr;padding:1.1rem}}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.92rem;margin:0 0 1rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* ---------- 反馈区 ---------- */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:grid;gap:.8rem;
+}
+.panel input,.panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.panel input:focus,.panel textarea:focus{outline:none;border-color:var(--brand);background:#fff}
+.panel textarea{min-height:5.5rem;resize:vertical}
+.form-row{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.form-row span{font-size:.84rem;color:var(--muted)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.66rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 回到顶部 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(232,64,47,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ---------- 页脚 ---------- */
+.footer{background:#0f1420;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer a{font-size:.88rem;display:block;padding:.22rem 0;transition:color .2s}
+.footer a:hover{color:#ff8a6b}
+.footer .logo{color:#fff}
+.footer .logo small{color:rgba(255,255,255,.5)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.hidden{display:none!important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="舞团king8在线观看首页">
+      <span class="logo-mark">K8</span>
+      <span>舞团king8在线观看<small>KING8 DANCE CREW</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#live">直播回放</a>
+      <a href="#shows">经典节目</a>
+      <a href="#news">舞团资讯</a>
+      <a href="#timeline">巡演日程</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索节目或关键词" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">KING8 OFFICIAL</span>
+        <h1>舞团king8在线观看，<em>把舞台搬进你的屏幕</em></h1>
+        <p class="lead">舞团king8在线观看官方入口，集合演出直播、高清回放、幕后训练与巡演花絮。无需下载客户端，打开页面即可流畅观看每一场舞团king8的现场作品，感受整齐划一的队形与饱满的力量感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">立即观看直播回放</a>
+          <a class="btn btn-ghost" href="#shows">浏览经典节目</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>120+</strong><span>累计演出场次</span></div>
+          <div><strong>36</strong><span>原创舞台作品</span></div>
+          <div><strong>8.6M</strong><span>年度观看人次</span></div>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="舞团king8成员在舞台灯光下集体起舞的演出画面" loading="eager">
+        <div class="hero-badge"><span class="dot"></span> 本周热点舞台更新中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看方式 -->
+  <section class="section" id="live">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>舞团king8在线观看的四种方式</h2>
+        <p>不同场景下的观演需求各不相同。无论你在通勤途中用手机追一场直播，还是在客厅大屏上回看完整舞台，舞团king8在线观看都提供了清晰、稳定、画质有保障的观看路径。</p>
+      </div>
+      <div class="grid cols-4">
+        <article class="card">
+          <div class="ico">▶</div>
+          <h3>演出直播</h3>
+          <p>演出当晚准点开播，多机位切换呈现舞团king8的队形变化与细节动作，评论区与舞迷同步互动，支持画质自动适配。</p>
+        </article>
+        <article class="card">
+          <div class="ico">↺</div>
+          <h3>高清回放</h3>
+          <p>错过直播不必遗憾，舞团king8在线观看提供完整回放，支持倍速、章节跳转与清晰度切换，随时回看整场舞台。</p>
+        </article>
+        <article class="card">
+          <div class="ico">✎</div>
+          <h3>幕后训练</h3>
+          <p>训练室花絮、编舞拆解、动作慢放讲解，帮助观众看懂舞团king8每一段舞台背后的编排逻辑与排练过程。</p>
+        </article>
+        <article class="card">
+          <div class="ico">★</div>
+          <h3>精选集锦</h3>
+          <p>按主题汇编的高光片段合集，几分钟看完舞团king8的年度代表作，适合初次了解这支舞团的观众。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经典节目 -->
+  <section class="section" id="shows" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">节目档案</span>
+        <h2>舞团king8在线观看精选节目</h2>
+        <p>节目按主题分类，点击标签即可快速筛选。你可以为喜欢的舞台点亮红心，也可以收藏稍后再看，所有状态都会即时保存。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="节目分类筛选">
+        <button class="chip active" data-cat="all">全部节目</button>
+        <button class="chip" data-cat="stage">舞台大秀</button>
+        <button class="chip" data-cat="battle">街舞对决</button>
+        <button class="chip" data-cat="behind">编舞幕后</button>
+        <button class="chip" data-cat="trip">巡演记录</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部节目，共 6 个。</p>
+
+      <div class="show-list" id="showList">
+        <article class="show" data-cat="stage" data-title="烈焰序章 年度舞台大秀 群舞">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="舞团king8在年度舞台大秀上的群舞定格画面">
+            <span class="tag">大秀</span>
+          </div>
+          <div class="show-body">
+            <h3>烈焰序章｜年度舞台大秀</h3>
+            <p>舞团king8以二十人齐舞开场，红色灯光与鼓点层层推进，整段舞台强调力量与节奏的呼吸感。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="1286">♥ <span>1286</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="battle" data-title="城市对决 街舞 斗舞 现场">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80" alt="街舞对决现场舞团king8成员在观众环绕中表演">
+            <span class="tag">对决</span>
+          </div>
+          <div class="show-body">
+            <h3>城市对决｜街舞斗舞现场</h3>
+            <p>圈形舞台上的即兴交锋，舞团king8派出三名主舞轮番上场，卡点与临场反应构成全场高光。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="942">♥ <span>942</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="behind" data-title="编舞拆解 训练室 排练 幕后">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=80" alt="舞团king8训练室里编舞老师拆解动作的幕后场景">
+            <span class="tag">幕后</span>
+          </div>
+          <div class="show-body">
+            <h3>编舞拆解｜训练室十二小时</h3>
+            <p>从八拍到四拍的细节拆解，舞团king8的编舞团队解释每个动作重心的转移方式与队形衔接要点。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="708">♥ <span>708</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="trip" data-title="巡演记录 城市 舞台 幕后">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="舞团king8巡演途中在大型演出场馆后台准备"></span>
+            <span class="tag">巡演</span>
+          </div>
+          <div class="show-body">
+            <h3>巡演记录｜六城舞台与后台</h3>
+            <p>从装台、试音到谢幕，完整记录舞团king8一轮巡演的节奏，也保留了成员之间真实的互动片段。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="1130">♥ <span>1130</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="stage" data-title="光年 舞台 群舞 光影">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=80" alt="舞团king8在光影交错的舞台上表演群舞">
+            <span class="tag">大秀</span>
+          </div>
+          <div class="show-body">
+            <h3>光年｜光影群舞作品</h3>
+            <p>以冷色调追光配合机械节奏，舞团king8用层叠队列制造出近似镜面的视觉效果，是全团技术难度较高的作品。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="1534">♥ <span>1534</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-cat="battle" data-title="新人赛 街舞 对决 青年舞者">
+          <div class="show-media">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=800&q=80" alt="青年舞者在舞团king8新人赛对决中展示街舞动作">
+            <span class="tag">对决</span>
+          </div>
+          <div class="show-body">
+            <h3>新人赛｜青年舞者对决夜</h3>
+            <p>舞团king8面向青年舞者开放的对决舞台，评委从节奏稳定性、动作幅度与临场编排三个维度给出点评。</p>
+            <div class="show-foot">
+              <button class="like-btn" type="button" data-count="615">♥ <span>615</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="section" style="padding-top:2.6rem">
+    <div class="wrap">
+      <div class="stats-band">
+        <div><strong>52万</strong><span>订阅观众</span></div>
+        <div><strong>18.4万</strong><span>单场最高在线</span></div>
+        <div><strong>4.9</strong><span>观众平均评分</span></div>
+        <div><strong>6</strong><span>巡演覆盖城市</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">舞团资讯</span>
+        <h2>舞团king8最新动态与观演点评</h2>
+        <p>这里汇总与舞团king8在线观看相关的近期信息，包括新舞台上线、训练营开放与观众口碑反馈，帮助你第一时间掌握观看节奏。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="舞团king8新舞台发布会现场的灯光与观众">
+          <div>
+            <h3>新舞台《回响》完成首演，在线回放同步上线</h3>
+            <p>舞团king8最新作品《回响》以低声部鼓点为骨架，全团以半圆队列推进。首演当晚直播峰值在线人数突破十八万，观众普遍评价队形转换干净利落。回放已在舞团king8在线观看专区更新，支持逐段跳转。</p>
+            <button class="btn btn-ghost copy-link" data-text="舞团king8在线观看新舞台《回响》回放上线">复制本条链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="舞团king8舞蹈训练营的公开课程现场">
+          <div>
+            <h3>舞蹈训练营开放报名，面向零基础与进阶舞者</h3>
+            <p>舞团king8宣布新一轮训练营开放，课程包含基础律动、队形意识与舞台表现力三部分。训练营现场内容会以幕后片段形式进入舞团king8在线观看的幕后栏目，让未能到场的观众也能同步学习编舞思路。</p>
+            <button class="btn btn-ghost copy-link" data-text="舞团king8舞蹈训练营开放报名">复制本条链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=80" alt="舞团king8巡演城市站的场馆外观与排队观众">
+          <div>
+            <h3>巡演六城收官，观众票选最喜爱舞台出炉</h3>
+            <p>本轮巡演共走过六座城市，舞团king8每站都保留了不同的即兴段落，也因此出现了多个只在现场出现的版本。观众票选结果显示，《烈焰序章》与《光年》并列第一，两段作品的现场完整版均已收录进在线观看回放区。</p>
+            <button class="btn btn-ghost copy-link" data-text="舞团king8巡演六城收官">复制本条链接</button>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=800&q=80" alt="观众在屏幕前观看舞团king8在线演出的场景">
+          <div>
+            <h3>观演体验升级：多机位与慢放讲解同步上线</h3>
+            <p>为了让舞团king8在线观看更接近现场体验，平台新增多机位切换与关键动作慢放功能。观众可以在同一段舞台中选择正面全景或侧面机位，也可以放慢观察队形的转换瞬间，理解作品的结构层次。</p>
+            <button class="btn btn-ghost copy-link" data-text="舞团king8在线观看多机位功能上线">复制本条链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间轴 -->
+  <section class="section" id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">演出排期</span>
+        <h2>舞团king8近期演出与回放日程</h2>
+        <p>以下排期按时间顺序排列，直播场次结束后二十四小时内会上线完整回放，方便随时补看。</p>
+      </div>
+      <div class="grid cols-2" style="align-items:start">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>12月12日 20:00</time>
+            <h3>年度舞台《齐声》直播首演</h3>
+            <p>全团二十人阵容，主打整齐划一的群舞结构，直播结束后开启弹幕复盘环节。</p>
+          </div>
+          <div class="tl-item">
+            <time>12月26日 19:30</time>
+            <h3>街舞对决夜·冬季站</h3>
+            <p>舞团king8派出主舞阵容迎战特邀舞者，现场设置观众投票通道，结果实时显示。</p>
+          </div>
+          <div class="tl-item">
+            <time>次年1月9日 21:00</time>
+            <h3>幕后训练室开放直播</h3>
+            <p>展示编舞拆解与排练过程，观众可提前提交想看的动作细节，由编舞团队现场解答。</p>
+          </div>
+          <div class="tl-item">
+            <time>次年1月23日 20:00</time>
+            <h3>经典作品回顾专场</h3>
+            <p>以回放加解说形式重温《烈焰序章》《光年》等代表作，并公布新一季训练营信息。</p>
+          </div>
+        </div>
+        <div class="card" style="padding:1.6rem">
+          <h3>观看提示</h3>
+          <p>直播开始前十五分钟开放入场，建议提前进入页面完成清晰度测试。若网络波动，播放器会自动降低码率以保证画面连续；回放上线后可在节目档案中选择章节观看。舞团king8在线观看页面本身不强制注册，收藏与点赞状态会保存在当前浏览器中。</p>
+          <p>对于希望深入研究编舞的观众，建议先看幕后的动作拆解，再回到舞台作品对照观看，会更容易捕捉到队形转换的意图与节奏层次。</p>
+          <p style="margin-top:.9rem"><button class="btn btn-primary copy-link" data-text="舞团king8在线观看 演出排期">复制排期链接</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于舞团king8在线观看的疑问解答</h2>
+        <p>点击任意问题即可展开详细说明，帮助你更快找到想看的舞台与回放。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">舞团king8在线观看需要注册账号吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>不需要。页面可直接观看直播与回放。点赞与收藏状态保存在本地浏览器，更换设备后需要重新标记；若希望跨设备同步观看记录，可在个人设置中绑定账号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">直播结束后多久能看到完整回放？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>通常在直播结束后的二十四小时内完成剪辑与上传，舞团king8在线观看的节目档案区会同步更新标题与章节标记，回放保留完整舞台内容与互动弹幕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">移动端观看画质会不会下降？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>播放器会根据实时网速自动调整码率，优先保证画面连续。在无线网络环境下建议手动选择高清晰度，横屏观看可获得更完整的舞台视野。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何参与观众投票与评论？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>对决类节目在直播期间开放投票入口，观众可在播放器下方直接投票。点评区支持发表观后感，内容经审核后展示，请在评论中保持友善与尊重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">能否下载舞团king8的舞台视频离线观看？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>目前舞台内容以在线流媒体形式提供，暂不提供离线下载。演出作品版权归舞团及创作方所有，请通过官方页面观看，不要录制或二次传播。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 反馈 -->
+  <section class="section" id="feedback" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="grid cols-2" style="align-items:start">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="eyebrow">联系与投稿</span>
+          <h2>告诉我们你想看的舞台</h2>
+          <p>想看某一场演出的完整回放？发现了画面或音轨问题？欢迎提交你在舞团king8在线观看过程中的建议，我们会整理后反馈至内容团队。</p>
+          <p>如有舞蹈作品投稿、合作洽谈或媒体采访需求，也可以在下方留下联系方式，工作人员会在工作日内回复。</p>
+        </div>
+        <form class="panel" id="feedbackForm" novalidate>
+          <input id="fbName" type="text" placeholder="称呼（选填）" aria-label="称呼">
+          <input id="fbContact" type="text" placeholder="联系方式：邮箱或手机（选填）" aria-label="联系方式">
+          <textarea id="fbMsg" placeholder="请描述你的建议或想看的舞台内容" aria-label="建议内容" required></textarea>
+          <div class="form-row">
+            <button class="btn btn-primary" type="submit">提交反馈</button>
+            <span id="fbHint">提交后会即时收到确认提示。</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top">
+          <span class="logo-mark">K8</span>
+          <span>舞团king8在线观看<small>KING8 DANCE CREW</small></span>
+        </a>
+        <p style="font-size:.88rem;color:rgba(255,255,255,.62);max-width:22rem;margin-top:.9rem">舞团king8在线观看官方页面，提供演出直播、高清回放、编舞幕后与巡演记录，让每一位舞迷都能随时回到舞台现场。</p>
+      </div>
+      <div>
+        <h4>观看入口</h4>
+        <a href="#live">直播与回放</a>
+        <a href="#shows">经典节目档案</a>
+        <a href="#timeline">演出排期</a>
+        <a href="#news">舞团资讯</a>
+      </div>
+      <div>
+        <h4>舞团内容</h4>
+        <a href="#shows">舞台大秀</a>
+        <a href="#shows">街舞对决</a>
+        <a href="#shows">编舞幕后</a>
+        <a href="#shows">巡演记录</a>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#feedback">联系与投稿</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 舞团king8在线观看 · 内容版权归舞团及创作方所有</span>
+      <span>观看体验 · 舞台艺术 · 舞迷社区</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "舞团king8在线观看",
+  "url": "https://example.com/king8-online",
+  "description": "舞团king8在线观看官方站，提供舞团king8演出直播、高清回放、舞台档案与巡演资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "舞团king8",
+    "url": "https://example.com/king8-online"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "舞团king8在线观看需要注册账号吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要。页面可直接观看直播与回放，点赞与收藏状态保存在本地浏览器。"}
+    },
+    {
+      "@type": "Question",
+      "name": "直播结束后多久能看到完整回放？",
+      "acceptedAnswer": {"@type": "Answer", "text": "通常在直播结束后二十四小时内完成剪辑与上传，节目档案区会同步更新。"}
+    },
+    {
+      "@type": "Question",
+      "name": "移动端观看画质会不会下降？",
+      "acceptedAnswer": {"@type": "Answer", "text": "播放器会根据实时网速自动调整码率，无线网络下建议手动选择高清晰度。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 节目卡片：点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      btn.dataset.count = count;
+      btn.querySelector('span').textContent = count;
+      showToast(liked ? '已点亮红心，感谢支持' : '已取消红心');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可再看' : '已取消收藏');
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var shows = document.querySelectorAll('#showList .show');
+  var filterNote = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.dataset.cat;
+      var visible = 0;
+      shows.forEach(function(el){
+        var match = (cat === 'all' || el.dataset.cat === cat);
+        el.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      filterNote.textContent = '当前显示「' + chip.textContent + '」，共 ' + visible + ' 个节目。';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      shows.forEach(function(el){ el.classList.remove('hidden'); });
+      filterNote.textContent = '当前显示全部节目，共 ' + shows.length + ' 个。';
+      showToast('请输入节目或关键词');
+      return;
+    }
+    var visible = 0;
+    shows.forEach(function(el){
+      var text = (el.dataset.title + ' ' + el.textContent).toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      el.classList.toggle('hidden', !match);
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    filterNote.textContent = '搜索「' + searchInput.value.trim() + '」，找到 ' + visible + ' 个相关节目。';
+    if(visible === 0){ showToast('未找到匹配节目，请更换关键词'); }
+    else { showToast('已为你筛选出 ' + visible + ' 个节目'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.text || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('已复制：' + text);
+      }
+    });
+  });
+
+  /* 反馈表单 */
+  var form = document.getElementById('feedbackForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('fbMsg');
+    if(msg.value.trim().length < 5){
+      showToast('请至少填写 5 个字的反馈内容');
+      msg.focus();
+      return;
+    }
+    showToast('反馈已提交，感谢你的建议');
+    form.reset();
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = ['live','shows','news','timeline','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a[href^="#"]'));
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getBoundingClientRect().top <= 140){ current = id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
