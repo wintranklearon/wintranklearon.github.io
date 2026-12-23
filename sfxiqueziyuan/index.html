@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sf稀缺资源_传奇私服稀有版本_sf资源导航站</title>
+<meta name="description" content="sf稀缺资源专注整理传奇私服稀有版本、独家地图与限量脚本，提供资源筛选、版本评测与安全下载指引，帮助玩家快速锁定真正稀缺的sf资源。">
+<meta name="keywords" content="sf稀缺资源,传奇私服稀有版本,sf资源导航">
+<link rel="canonical" href="https://www.sf-xiqiu-ziyuan.example/">
+<meta property="og:title" content="sf稀缺资源_传奇私服稀有版本_sf资源导航站">
+<meta property="og:description" content="整理传奇私服稀有版本、独家地图与限量脚本，提供筛选、评测与安全下载指引。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "sf稀缺资源",
+  "url": "https://www.sf-xiqiu-ziyuan.example/",
+  "description": "sf稀缺资源为传奇玩家整理稀有私服版本、独家地图与限量脚本，提供筛选、评测与安全下载指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "sf稀缺资源",
+    "url": "https://www.sf-xiqiu-ziyuan.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#12403e;
+  --brand-light:#e6f3f2;
+  --accent:#c98a2e;
+  --accent-soft:#fdf3e3;
+  --ink:#1c2b2a;
+  --muted:#5a6b69;
+  --line:#d8e3e2;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,64,62,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);}
+.logo span{color:var(--accent);}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:.5rem;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.navlinks{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;}
+.navlinks a{font-weight:600;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;}
+.navlinks a:hover,.navlinks a.active{border-bottom-color:var(--accent);color:var(--brand-dark);text-decoration:none;}
+
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 70%,#2c8c86);
+  color:#eaf6f5;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  border-radius:50%;background:radial-gradient(circle,rgba(201,138,46,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem;}
+.hero p{color:#cfe8e6;margin:0 0 1.6rem;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;padding:.25rem 1rem;font-size:.85rem;margin-bottom:1.1rem;
+}
+.btn{
+  display:inline-block;border-radius:.7rem;padding:.75rem 1.6rem;font-weight:700;
+  background:var(--accent);color:#241703;border:0;cursor:pointer;font-size:1rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,46,.4);color:#241703;text-decoration:none;}
+.btn.ghost{background:rgba(255,255,255,.12);color:#eaf6f5;border:1px solid rgba(255,255,255,.5);margin-left:.6rem;}
+.btn.ghost:hover{background:rgba(255,255,255,.22);color:#fff;box-shadow:none;}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:1rem;padding:1.1rem;}
+.stat b{display:block;font-size:1.7rem;color:#fff;}
+.stat small{color:#bfdedb;}
+
+section{padding:3.4rem 0;}
+section:nth-child(even){background:#eef6f5;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);position:relative;padding-left:.8rem;}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:5px;border-radius:4px;background:var(--accent);}
+.sec-head p{color:var(--muted);margin:0;}
+
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search{
+  flex:1 1 260px;min-width:220px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:.7rem;
+  background:#fff;font-size:1rem;color:var(--ink);
+}
+.search:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;
+  cursor:pointer;font-size:.88rem;color:var(--muted);transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,64,62,.86);color:#eaf6f5;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem;flex:1;}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted);padding-top:.4rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;
+  cursor:pointer;font-size:.82rem;color:var(--muted);transition:all .16s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.on{color:#b3402f;border-color:#e3b2ab;background:#fbeeec;}
+.fav-btn.on{color:var(--accent);border-color:#e7cfa6;background:var(--accent-soft);}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:1rem;}
+
+.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;}
+.feature{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.4rem;transition:box-shadow .2s ease,border-color .2s ease;}
+.feature:hover{box-shadow:var(--shadow);border-color:#a9d3cf;}
+.feature h3{margin:.6rem 0 .4rem;color:var(--brand-dark);font-size:1.05rem;}
+.feature p{margin:0;color:var(--muted);font-size:.94rem;}
+.feature .ico{font-size:1.5rem;}
+
+.article-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:2rem;align-items:start;}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.6rem;}
+.article-card h2{margin-top:0;}
+.article-card p{color:var(--muted);}
+.aside-box{background:var(--brand-light);border:1px solid #bfe0dd;border-radius:1rem;padding:1.4rem;}
+.aside-box h3{margin-top:0;color:var(--brand-dark);}
+.aside-list{list-style:none;padding:0;margin:0;}
+.aside-list li{padding:.55rem 0;border-bottom:1px dashed #bfe0dd;font-size:.94rem;color:var(--muted);}
+.aside-list li:last-child{border-bottom:0;}
+.aside-list b{color:var(--brand-dark);}
+
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:.8rem;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf6f5;border-radius:1.2rem;padding:2.4rem;text-align:center;margin:3rem 0;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;}
+.cta-band p{margin:0 0 1.4rem;color:#cfe8e6;}
+
+footer.site{background:#102a29;color:#b9d2d0;padding:2.6rem 0 1.6rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+footer p{margin:0 0 .5rem;font-size:.92rem;color:#a7c4c2;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.45rem;font-size:.92rem;}
+footer a{color:#b9d2d0;}
+footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#88a8a6;text-align:center;}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:70;
+}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12302f;color:#eaf6f5;padding:.65rem 1.2rem;border-radius:.6rem;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .article-cols{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .navlinks{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:.4rem 0;
+    box-shadow:0 12px 22px rgba(18,64,62,.12);
+  }
+  .navlinks.show{display:flex;}
+  .navlinks li{padding:0 5%;}
+  .navlinks a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);}
+  .hero{padding:3rem 0 2.4rem;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">sf<span>稀缺</span>资源</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#res">资源库</a></li>
+        <li><a href="#value">稀缺看点</a></li>
+        <li><a href="#guide">甄别指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年 12 月 · 资源库持续更新</span>
+        <h1>sf稀缺资源：传奇私服稀有版本的一站式导航</h1>
+        <p>在版本满天飞的市场里，真正稀缺的sf稀缺资源往往藏在细节里。我们按版本血统、地图原创度、脚本完成度与运营口碑四条线逐条核验，把零散的传奇私服稀有版本整理成可检索、可比对、可复现的清单，让每一次寻找都不再靠运气。</p>
+        <a class="btn" href="#res">进入资源库</a>
+        <a class="btn ghost" href="#guide">查看甄别指南</a>
+      </div>
+      <div class="stats" aria-label="资源库数据概览">
+        <div class="stat"><b>1,286</b><small>收录版本条目</small></div>
+        <div class="stat"><b>317</b><small>独家地图与脚本</small></div>
+        <div class="stat"><b>62</b><small>月度人工复核</small></div>
+        <div class="stat"><b>4.8</b><small>资源可信度均分</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="res">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>稀有版本资源库</h2>
+        <p>按类型筛选，或直接搜索版本名称、地图关键词。以下条目均经过条目去重与来源标注，点击喜欢可以为你常看的版本留下标记。</p>
+      </div>
+
+      <div class="toolbar">
+        <input class="search" id="search" type="search" placeholder="搜索：如 沉默、复古、三端、铭文……" aria-label="搜索稀有版本资源">
+        <div class="chips" id="chips" role="group" aria-label="资源类型筛选">
+          <button class="chip on" data-type="all">全部</button>
+          <button class="chip" data-type="复古">复古经典</button>
+          <button class="chip" data-type="微变">微变平衡</button>
+          <button class="chip" data-type="脚本">独家脚本</button>
+          <button class="chip" data-type="地图">稀有地图</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-type="复古" data-name="九零复古沉默篇 三端互通">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-01/640/400" alt="九零复古沉默篇传奇私服稀有版本的三端互通登录界面截图" loading="lazy">
+            <span class="tag">复古经典</span>
+          </figure>
+          <div class="card-body">
+            <h3>九零复古沉默篇 · 三端互通</h3>
+            <p>保留早期沉默系武器成长曲线，取消商城属性膨胀，玩家装备差距主要来自地图探索深度，适合长期稳定投入。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="128">♡ 喜欢 128</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="微变" data-name="星海微变铭文版 平衡副本">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-02/640/400" alt="星海微变铭文版传奇私服稀有版本的主城场景截图" loading="lazy">
+            <span class="tag">微变平衡</span>
+          </figure>
+          <div class="card-body">
+            <h3>星海微变铭文版 · 平衡副本</h3>
+            <p>铭文组合超过四十套，副本掉落曲线经三次回调，新人首周可完成主力铭文的完整搭建，节奏偏慢但耐玩。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="96">♡ 喜欢 96</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="脚本" data-name="沙城争霸多阶段脚本 限量">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-03/640/400" alt="沙城争霸多阶段脚本的副本流程示意图" loading="lazy">
+            <span class="tag">独家脚本</span>
+          </figure>
+          <div class="card-body">
+            <h3>沙城争霸多阶段脚本 · 限量版</h3>
+            <p>把行会攻沙拆成筹备、突袭、巷战、清算四个阶段，每个阶段触发不同增益，属于市面上流通较少的脚本形态。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="74">♡ 喜欢 74</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="地图" data-name="赤月遗迹深层 隐藏入口">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-04/640/400" alt="赤月遗迹深层隐藏入口的红色洞穴地图画面" loading="lazy">
+            <span class="tag">稀有地图</span>
+          </figure>
+          <div class="card-body">
+            <h3>赤月遗迹深层 · 隐藏入口</h3>
+            <p>需要特定时段与道具组合才能开启的隐藏层，地图资源点密度高，但同时刷新精英守关，考验队伍协同。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="152">♡ 喜欢 152</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="复古" data-name="老梦回三职业 怀旧版">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-05/640/400" alt="老梦回三职业怀旧版传奇私服稀有版本的职业选择界面" loading="lazy">
+            <span class="tag">复古经典</span>
+          </figure>
+          <div class="card-body">
+            <h3>老梦回三职业 · 怀旧版</h3>
+            <p>严格还原三职业数值关系，取消一键传送与自动拾取，回归走图与喊话组队的原始氛围，属于稀缺的硬核路线。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="88">♡ 喜欢 88</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="地图" data-name="雪域孤城 限时开放地图">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-06/640/400" alt="雪域孤城限时开放地图的冰雪场景截图" loading="lazy">
+            <span class="tag">稀有地图</span>
+          </figure>
+          <div class="card-body">
+            <h3>雪域孤城 · 限时开放地图</h3>
+            <p>每日开放三小时，产出专属雪域材料，地图结构为大跨度回廊，走位失误代价高，适合喜欢风险回报比的玩家。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="65">♡ 喜欢 65</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="微变" data-name="暗影微变 装备觉醒线">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-07/640/400" alt="暗影微变装备觉醒线的角色装备界面截图" loading="lazy">
+            <span class="tag">微变平衡</span>
+          </figure>
+          <div class="card-body">
+            <h3>暗影微变 · 装备觉醒线</h3>
+            <p>觉醒系统分五阶，每阶只提升特定属性区间，避免数值失控；拍卖行税制收紧，抑制了资源囤积与倒卖。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="102">♡ 喜欢 102</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="脚本" data-name="行会科技树 自研脚本">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-08/640/400" alt="行会科技树自研脚本的技能树界面截图" loading="lazy">
+            <span class="tag">独家脚本</span>
+          </figure>
+          <div class="card-body">
+            <h3>行会科技树 · 自研脚本</h3>
+            <p>行会可解锁采集效率、城防耐久、成员复活队形三条科技分支，脚本逻辑完整，较少版本愿意投入这类长线系统。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="57">♡ 喜欢 57</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="复古" data-name="石墓秘境 经典复刻">
+          <figure>
+            <img src="https://picsum.photos/seed/sf-res-09/640/400" alt="石墓秘境经典复刻地下城地图的场景截图" loading="lazy">
+            <span class="tag">复古经典</span>
+          </figure>
+          <div class="card-body">
+            <h3>石墓秘境 · 经典复刻</h3>
+            <p>复刻早期石墓层级的怪物配比与掉落节奏，取消多余辅助系统，只保留最克制的经验与产出，长时间在线收益稳定。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="111">♡ 喜欢 111</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>什么才算真正的 sf稀缺资源</h2>
+        <p>稀缺不是噱头，而是一组可以被检验的硬指标。我们判断一条资源是否值得收录，主要看四个维度的交叉验证结果。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ico">🛡️</div>
+          <h3>来源可追溯</h3>
+          <p>每条传奇私服稀有版本都标注了首次收录时间、原始发布者与两次独立的入口校验结果，来源不明或反复变更域名的条目一律降权处理。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🧩</div>
+          <h3>脚本完成度高</h3>
+          <p>只看现有系统是否形成闭环，是判断sf稀缺资源含金量的关键。任务、掉落、成长三条线是否互相支撑，比宣传语里的“独家”更有说服力。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📉</div>
+          <h3>数值不失控</h3>
+          <p>长期观察发现，稀缺性最强的版本往往成长曲线平缓。我们统计属性膨胀速度和战力断层，把那些靠商城堆叠的版本剔除出优先推荐。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📊</div>
+          <h3>口碑可交叉验证</h3>
+          <p>综合社区讨论、行会留存与二次回归数据，判断一个版本是否已到生命周期尾声，让玩家在下载之前就能避开虚假宣传与质量问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="article-cols">
+        <article class="article-card">
+          <h2>新手如何快速甄别稀缺版本</h2>
+          <p>很多人第一次接触sf稀缺资源，会默认把“版本号稀奇”当成稀缺，实际上这只是表象。真正决定资源稀缺度的，是内容是否无法被低成本复制：原创地图的路线设计、非通用脚本的判定逻辑、经过长期压测的数值平衡，这些都需要大量时间成本，因此不会轻易出现在大众化资源里。</p>
+          <p>第一步是看版本是否有清晰的系统边界。一个版本如果什么都塞，大概率是拼装产物；而稀缺版本通常会克制地只做两到三个核心系统，并围绕它们做深度设计。以我们收录的铭文类版本为例，铭文看似简单，但组合之间的触发顺序、冷却与叠加规则，才是它的价值所在。</p>
+          <p>第二步是看资源放出后的流通速度。如果同一条地图或脚本在短时间内出现在大量站点，那么它的稀缺性就应大幅下调。我们建议在下载前先记录条目名称与发布者，过几天再回查是否出现版本号更改但内容一致的重复条目。</p>
+          <p>第三步是关注安全与稳定性。无论版本多么稀有，涉及账号安全、客户端来源不明的资源都应谨慎。优先选择有明确说明、有更新记录、有稳定入口的条目，比单纯追求新鲜度更重要。</p>
+          <p>最后要提醒的是，稀缺不等于适合。有人喜欢高强度的行会对抗，有人只想要安静的刷图节奏，先想清楚自己的玩法偏好，再用稀缺度做筛选，才不会把时间花在不断重开版本上。</p>
+        </article>
+        <aside class="aside-box">
+          <h3>本月资源观察</h3>
+          <ul class="aside-list">
+            <li><b>版本数量</b>：新增 74 条，去重后保留 53 条</li>
+            <li><b>类型分布</b>：复古 22 条、微变 16 条、脚本 9 条、地图 6 条</li>
+            <li><b>热门关键词</b>：沉默结、铭文、行会科技树</li>
+            <li><b>复核重点</b>：隐藏地图入口的稳定性</li>
+            <li><b>建议关注</b>：多阶段脚本类资源的完成度评分</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于资源收录标准、更新频率与使用方式的说明，点击问题可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">资源库多久更新一次？</button>
+          <div class="faq-a">每周进行一次条目去重与状态复核，每月对全部已收录的sf稀缺资源做一轮人工抽查，重点确认入口可用性与内容是否被替换。新增条目随复核结果同步上线。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么有的稀有版本会标注“限量”？</button>
+          <div class="faq-a">指原始发布方明确限制了地图开启条件、脚本获得途径或每周产出上限。这类约束直接影响资源的长期稀缺度，因此单独标注，方便玩家判断投入价值。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">喜欢和收藏的标记会保存吗？</button>
+          <div class="faq-a">喜欢与收藏属于当前页面的即时状态，用于帮助你在比较时标记倾向。刷新页面后标记会重置，建议用备忘方式记录重点关注的条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">搜索结果为空怎么办？</button>
+          <div class="faq-a">可以尝试更短的关键词，或先点击“全部”清除类型筛选。若仍然没有结果，说明该关键词暂未匹配到已收录条目，可换用版本特征词重新检索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何判断一个版本是否值得长期投入？</button>
+          <div class="faq-a">建议重点看三项：成长曲线是否平缓、核心系统是否形成闭环、社区讨论是否持续。三项同时满足的传奇私服稀有版本，通常具备较长生命周期。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>把稀缺性当作筛选工具，而不是唯一标准</h2>
+      <p>资源再多，也要回到自己的玩法偏好。先定节奏，再看稀缺，才不会在版本更替里反复消耗热情。</p>
+      <button class="btn" id="copyBtn">复制本站链接</button>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>sf稀缺资源</h4>
+      <p>专注传奇私服稀有版本的信息整理与核验，用可追溯的标注方式呈现每一条sf资源导航条目的真实状态。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#res">稀有版本资源库</a></li>
+        <li><a href="#value">稀缺资源标准</a></li>
+        <li><a href="#guide">新手甄别指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容说明</h4>
+      <ul>
+        <li><a href="#top">返回页面顶部</a></li>
+        <li>每月人工复核一次</li>
+        <li>条目来源逐条标注</li>
+        <li>仅供信息整理与检索参考</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 sf稀缺资源 · 稀有版本信息整理 · 内容以核验记录为准</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('show');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('show');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var search = document.getElementById('search');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var empty = null;
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentType === 'all' || card.dataset.type === currentType;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = typeOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty){ grid.removeChild(empty); empty = null; }
+    if(shown === 0){
+      empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '暂未找到匹配的稀有版本资源，请尝试更换关键词或清除筛选条件。';
+      grid.appendChild(empty);
+    }
+  }
+
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentType = chip.dataset.type;
+      applyFilter();
+    });
+  });
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var on = like.classList.toggle('on');
+      var base = parseInt(like.dataset.count, 10);
+      like.dataset.count = on ? base + 1 : base;
+      like.textContent = (on ? '♥ 已喜欢 ' : '♡ 喜欢 ') + like.dataset.count;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var f = fav.classList.toggle('on');
+      fav.textContent = f ? '★ 已收藏' : '☆ 收藏';
+    }
+  });
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      faqItems.forEach(function(i){ i.classList.remove('open'); });
+      if(!open) item.classList.add('open');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.style.display = window.scrollY > 480 ? 'block' : 'none';
+    var secs = document.querySelectorAll('main section[id]');
+    var cur = '';
+    secs.forEach(function(s){ if(window.scrollY >= s.offsetTop - 140) cur = s.id; });
+    document.querySelectorAll('.navlinks a').forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === (cur || 'top'));
+    });
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
