@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛实时精彩爆料_大赛新闻速递_赛事赛况追踪</title>
+<meta name="description" content="每日大赛实时精彩爆料，汇总赛事新闻速递、赛况追踪、选手动态与专业点评，助你第一时间掌握每日大赛实时精彩爆料与赛场看点。">
+<meta name="keywords" content="每日大赛实时精彩爆料,大赛新闻速递,赛事赛况追踪,赛程结果,选手动态">
+<link rel="canonical" href="https://www.dailymatchflash.cn/">
+<meta property="og:title" content="每日大赛实时精彩爆料_大赛新闻速递_赛事赛况追踪">
+<meta property="og:description" content="每日大赛实时精彩爆料，聚合赛事新闻速递、赛况追踪与选手动态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛实时精彩爆料",
+  "url": "https://www.dailymatchflash.cn/",
+  "inLanguage": "zh-CN",
+  "description": "每日大赛实时精彩爆料，提供赛事新闻速递、赛况追踪、选手动态与专业点评。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大赛实时精彩爆料",
+    "areaServed": "中国大陆"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16222e;
+  --ink-soft:#46586b;
+  --line:#dfe7ee;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --primary:#0f5c8c;
+  --primary-dark:#0a4468;
+  --accent:#e0533d;
+  --accent-soft:#fdecea;
+  --mint:#1f9d86;
+  --mint-soft:#e3f6f2;
+  --gold:#c98a12;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,92,140,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:1.18rem;font-weight:800;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--mint));color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;letter-spacing:0;}
+.nav-toggle{margin-left:auto;display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;}
+.nav-toggle:hover{background:var(--primary-dark);}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s;}
+.nav a:hover,.nav a:focus{background:var(--mint-soft);color:var(--primary-dark);}
+.nav a.active{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#0f5c8c 0%,#0a4468 55%,#1f9d86 130%);color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 65%);pointer-events:none;}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);color:#fff;margin-bottom:.5em;}
+.hero p.lead{font-size:1rem;color:#e6f1f8;max-width:52ch;}
+.hero-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem;}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .7rem;border-radius:999px;font-size:.82rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:12px;padding:.9rem;}
+.stat b{display:block;font-size:1.45rem;color:#fff;}
+.stat span{font-size:.8rem;color:#cfe6f3;}
+
+/* live ticker */
+.ticker{background:var(--ink);color:#dfeaf2;font-size:.88rem;padding:.5rem 0;overflow:hidden;}
+.ticker-track{display:flex;gap:2.6rem;white-space:nowrap;animation:slide 38s linear infinite;}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused;}
+.ticker-item b{color:#ffd166;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none;}}
+
+section{padding:3rem 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap;}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0;}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.92rem;max-width:60ch;}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--mint);text-transform:uppercase;margin-bottom:.4rem;}
+
+/* filters */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;box-shadow:var(--shadow);}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);min-width:0;}
+.search-box input::placeholder{color:#94a6b8;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:all .2s;font-family:inherit;}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-note{font-size:.86rem;color:var(--ink-soft);min-height:1.4em;}
+
+/* news grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9dcea;}
+.card-media{position:relative;aspect-ratio:16/10;background:#dce8f2;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.tag-pill{position:absolute;left:.7rem;top:.7rem;background:rgba(10,68,104,.86);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.03em;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card h3{font-size:1.03rem;margin-bottom:.5rem;}
+.card .meta{font-size:.78rem;color:#7d8fa1;margin-bottom:.5rem;display:flex;gap:.7rem;flex-wrap:wrap;}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.act{border:1px solid var(--line);background:#fbfdff;color:var(--ink-soft);border-radius:9px;padding:.3rem .62rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;transition:all .2s;}
+.act:hover{border-color:var(--primary);color:var(--primary);}
+.act.liked{background:var(--accent-soft);border-color:#f7c5bc;color:var(--accent);}
+.act.saved{background:var(--mint-soft);border-color:#b6e3d9;color:#0f7a67;}
+.act.reported{background:#fff4e0;border-color:#f2d18c;color:var(--gold);}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* featured / radar */
+.radar{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:stretch;}
+.radar-main{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);}
+.radar-main h3{font-size:1.2rem;}
+.radar-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;}
+.radar-list li{display:flex;gap:.75rem;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;}
+.radar-list li:last-child{border-bottom:0;}
+.radar-list .idx{flex:0 0 26px;height:26px;border-radius:8px;background:var(--mint-soft);color:#0f7a67;display:grid;place-items:center;font-weight:700;font-size:.8rem;}
+.radar-list .idx.hot{background:var(--accent-soft);color:var(--accent);}
+.radar-list small{display:block;color:#8595a6;font-size:.78rem;}
+
+/* team table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1.1rem;color:var(--ink-soft);font-size:.86rem;border-bottom:1px solid var(--line);}
+th,td{padding:.75rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef4f9;font-size:.82rem;color:var(--primary-dark);letter-spacing:.03em;}
+tbody tr:hover{background:#f7fbfe;}
+td .num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--primary-dark);}
+.trend-up{color:var(--mint);font-weight:700;}
+.trend-down{color:var(--accent);font-weight:700;}
+
+/* experts */
+.experts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.expert{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:transform .25s,box-shadow .25s;}
+.expert:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.expert img{width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--mint-soft);}
+.expert h3{font-size:1rem;margin-bottom:.2rem;}
+.expert .role{font-size:.8rem;color:var(--mint);font-weight:700;margin-bottom:.6rem;}
+.expert p{font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);font-family:inherit;}
+.faq-q:hover{color:var(--primary);}
+.faq-q .sign{flex:0 0 22px;text-align:center;color:var(--primary);font-weight:800;transition:transform .25s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#0a4468,#1f9d86);color:#fff;border-radius:18px;padding:2.2rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+.cta h2{color:#fff;margin-bottom:.4rem;font-size:1.4rem;}
+.cta p{color:#dff0ea;margin:0;max-width:52ch;}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border:0;border-radius:11px;padding:.75rem 1.4rem;font-size:.96rem;font-weight:700;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s;}
+.btn-primary{background:#fff;color:var(--primary-dark);}
+.btn-primary:hover{background:#e9f6f1;transform:translateY(-2px);}
+
+/* footer */
+.site-footer{background:#10202c;color:#b9c9d6;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{color:#b9c9d6;font-size:.9rem;display:inline-block;padding:.15rem 0;}
+.site-footer a:hover{color:#7fe0cb;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa3b3;}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .28s;z-index:99;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,92,140,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(12,26,36,.6);display:none;place-items:center;padding:1rem;z-index:120;}
+.modal-mask.show{display:grid;}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:88vh;overflow:auto;}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+.btn-ghost{background:#f2f6fa;color:var(--ink-soft);}
+.btn-ghost:hover{background:#e6eef6;}
+.btn-save{background:var(--primary);color:#fff;}
+.btn-save:hover{background:var(--primary-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .radar{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .nav{display:none;width:100%;flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;margin-left:0;}
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;border-radius:10px;font-size:.98rem;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.2rem 0;}
+  .cta{padding:1.6rem;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .logo{font-size:1.02rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="每日大赛实时精彩爆料 首页">
+      <span class="logo-mark" aria-hidden="true">赛</span>
+      每日大赛实时精彩爆料
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 栏目</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#flash" class="active">实时爆料</a>
+      <a href="#radar">热点雷达</a>
+      <a href="#board">赛况榜</a>
+      <a href="#experts">点评团</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">爆料投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#a8e6d8;">Daily Match Flash</span>
+        <h1>每日大赛实时精彩爆料，第一时间掌握赛场风向</h1>
+        <p class="lead">从清晨的首场比赛到深夜的加时决胜，我们把每日大赛实时精彩爆料整理成清晰可读的赛况速递：比分变化、关键回合、选手状态、战术取舍与赛后声音，一条不漏地呈现给关注赛事的你。</p>
+        <div class="hero-badges">
+          <span class="badge">多点位同步更新</span>
+          <span class="badge">现场向爆料</span>
+          <span class="badge">专业点评团</span>
+          <span class="badge">赛况数据追踪</span>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div class="stat"><b>186</b><span>今日已核实爆料条目</span></div>
+        <div class="stat"><b>42</b><span>同步追踪的大赛项目</span></div>
+        <div class="stat"><b>24h</b><span>赛况速递滚动覆盖</span></div>
+        <div class="stat"><b>96.4%</b><span>爆料线索采纳率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="实时滚动速递">
+    <div class="ticker-track">
+      <span class="ticker-item"><b>【速递】</b>东区半决赛第三回合进入加时，主攻手救球倒地后坚持返场</span>
+      <span class="ticker-item"><b>【速递】</b>青训组今日公示名单，三名新秀首次入选正赛阵容</span>
+      <span class="ticker-item"><b>【速递】</b>城市邀请赛门票加开一层看台，现场信号塔完成升级</span>
+      <span class="ticker-item"><b>【速递】</b>裁判组说明末节两次关键判罚依据，慢镜头回放同步公开</span>
+      <span class="ticker-item"><b>【速递】</b>东区半决赛第三回合进入加时，主攻手救球倒地后坚持返场</span>
+      <span class="ticker-item"><b>【速递】</b>青训组今日公示名单，三名新秀首次入选正赛阵容</span>
+      <span class="ticker-item"><b>【速递】</b>城市邀请赛门票加开一层看台，现场信号塔完成升级</span>
+      <span class="ticker-item"><b>【速递】</b>裁判组说明末节两次关键判罚依据，慢镜头回放同步公开</span>
+    </div>
+  </div>
+
+  <section id="flash">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Live Flash</span>
+          <h2>今日实时爆料速递</h2>
+          <p>按项目标签筛选，或直接搜索关键词，快速定位你关心的每日大赛实时精彩爆料条目。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索爆料条目</label>
+          <input id="searchInput" type="search" placeholder="搜索项目、选手或关键词，如 排球、加时、裁判" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="球类" type="button">球类</button>
+          <button class="chip" data-tag="田径" type="button">田径</button>
+          <button class="chip" data-tag="技战术" type="button">技战术</button>
+          <button class="chip" data-tag="人物" type="button">人物</button>
+          <button class="chip" data-tag="赛务" type="button">赛务</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="newsGrid">
+
+        <article class="card" data-tag="球类" data-keywords="排球 加时 主攻手 半决赛 救球">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=800&q=70" alt="室内排球半决赛加时阶段主攻手跃起扣球的比赛现场" loading="lazy">
+            <span class="tag-pill">球类</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>东区半决赛</span><span>今日 20:14</span></div>
+            <h3>第三回合进入加时，主攻手救球后返场完成关键拦网</h3>
+            <p>比赛在第四局末段被追平，加时段双方交替领先。主攻手在一次飞身救球中与自由人相撞，短暂处理后重新登场，并在最后一攻完成拦网封堵。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="128" aria-pressed="false">👍 赞 <span class="num">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="田径" data-keywords="田径 百米 预赛 起跑 计时">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="田径场百米预赛起跑线上选手蹬离起跑器的瞬间" loading="lazy">
+            <span class="tag-pill">田径</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>百米预赛</span><span>今日 18:40</span></div>
+            <h3>百米预赛六组全部结束，八人进入次轮且起跑反应集中</h3>
+            <p>场地风向转为顺风，预赛成绩整体抬升。技术组回看起跑录像后确认，多组选手的蹬离角度趋于一致，这说明起跑训练的细化已有明显成效。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="97" aria-pressed="false">👍 赞 <span class="num">97</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="技战术" data-keywords="技战术 挡拆 换防 节奏 教练">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="教练在战术板前布置挡拆与换防策略的比赛暂停画面" loading="lazy">
+            <span class="tag-pill">技战术</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>战术复盘</span><span>今日 17:05</span></div>
+            <h3>挡拆后的换防选择，成为本场胜负分水岭</h3>
+            <p>第三节中段连续三次挡拆，防守方坚持换防，进攻方随即用弱侧空切回应。教练组在暂停后改为延误再回位，节奏被重新拉回自己一方。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="156" aria-pressed="false">👍 赞 <span class="num">156</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-keywords="人物 新秀 青训 首秀 名单">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="青训新秀在训练馆接受首次正赛名单公示后的采访" loading="lazy">
+            <span class="tag-pill">人物</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>青训动态</span><span>今日 15:22</span></div>
+            <h3>三名青训新秀首次进入正赛名单，首秀时间待定</h3>
+            <p>公示名单显示，三名新秀分别补强二传与副攻位置。青训主管表示，是否安排首秀要看对阵强度与身体恢复数据，不会为了话题性冒险。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="112" aria-pressed="false">👍 赞 <span class="num">112</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="赛务" data-keywords="赛务 裁判 判罚 回放 规则">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="现场裁判组通过回放设备核对末节关键判罚的场边画面" loading="lazy">
+            <span class="tag-pill">赛务</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>裁判公告</span><span>今日 13:48</span></div>
+            <h3>裁判组公开末节两次关键判罚依据，回放同步释出</h3>
+            <p>裁判长在赛务通气会上说明，两次判罚均以接触发生瞬间与球权归属为判断核心。相关回放在官方渠道同步释出，供各队与观众对照观看。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="88" aria-pressed="false">👍 赞 <span class="num">88</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="赛务" data-keywords="赛务 门票 看台 信号 观赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=70" alt="城市邀请赛场馆加开看台后观众入场的排队场景" loading="lazy">
+            <span class="tag-pill">赛务</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>观赛服务</span><span>今日 11:30</span></div>
+            <h3>城市邀请赛加开一层看台，现场网络与转播同步升级</h3>
+            <p>场馆方面确认，加开看台后总容纳人数上调，入场通道由四条增至六条。现场增设移动信号车，保障观众实时查看赛况与回放。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="76" aria-pressed="false">👍 赞 <span class="num">76</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="球类" data-keywords="球类 决胜局 发球 一传 换人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=70" alt="球类决胜局发球跳发与一传垫球的对抗瞬间" loading="lazy">
+            <span class="tag-pill">球类</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>决胜局</span><span>今日 10:12</span></div>
+            <h3>决胜局发球轮次调整，一传体系稳住后反超两分</h3>
+            <p>教练在决胜局中段换上一名发球稳定的替补，连续三轮压制对方一传线路。对手随即调整接发站位，比赛重新回到胶着状态。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="143" aria-pressed="false">👍 赞 <span class="num">143</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-keywords="人物 队长 伤情 复出 康复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="队长在场边进行康复拉伸并观察队友训练的画面" loading="lazy">
+            <span class="tag-pill">人物</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>伤情追踪</span><span>今日 09:35</span></div>
+            <h3>队长康复进度更新，复出时间落在次日窗口</h3>
+            <p>队医组通报，队长已完成对抗性训练的大部分项目，剩余负荷测试通过后即可进入名单。球队强调一切以医疗组评估为准。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="164" aria-pressed="false">👍 赞 <span class="num">164</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-link="https://www.dailymatchflash.cn/#flash">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="radar">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Hot Radar</span>
+          <h2>热点雷达：今日爆料主线</h2>
+          <p>把零散信息串成主线，帮助读者理解每日大赛实时精彩爆料背后的赛程逻辑。</p>
+        </div>
+      </div>
+      <div class="radar">
+        <div class="radar-main">
+          <h3>主线一：加时与决胜局成为今日高频词</h3>
+          <p>今天的赛程密集度高于平日，多个项目在同一天进入淘汰阶段的第二轮。上午的预赛以成绩排序为主，节奏明快；午后开始，各项目的对阵强度迅速抬升，多场比赛被拖入加时或决胜局。赛务组为此延长了两处场馆的开放时间，并在关键场次增加计时与回放人员。</p>
+          <p>从爆料线索的分布看，观众关注点集中在三类：关键回合的判罚依据、主力选手的身体状态、以及教练在暂停时的换人选择。围绕这三点，我们在每一条赛况速递中尽量补充可核对的信息，包括发生时间、局分变化和明确的人员调整，而不是只给出结果。</p>
+          <p>值得注意的是，今日的加时并非偶然。多支队伍在赛前都强调“把节能留给最后十分钟”，因此在常规阶段更多使用轮换阵容。这一策略在比分接近时确实带来体能优势，但也让前半程的分差更难拉开，间接提高了比赛进入延长时段的概率。</p>
+          <h3 style="font-size:1.05rem;margin-top:1rem;">主线二：青训名单与主力伤情交织</h3>
+          <p>青训公示名单与队长伤情更新在同一天出现，让阵容话题变得复杂。球队的公开口径很克制：新秀是否登场取决于对阵强度，队长是否回归取决于负荷测试。这样的表述既是保护选手，也意味着赛前首发悬念会保留到最后一刻。</p>
+        </div>
+        <div class="radar-list" aria-label="热议条目排行">
+          <ul>
+            <li><span class="idx hot">1</span><div><strong>加时救球后返场</strong><small>主攻手身体状态成为赛后焦点</small></div></li>
+            <li><span class="idx hot">2</span><div><strong>挡拆换防争议</strong><small>第三节战术调整的复盘热度持续</small></div></li>
+            <li><span class="idx">3</span><div><strong>裁判判罚说明</strong><small>回放释出后讨论趋于理性</small></div></li>
+            <li><span class="idx">4</span><div><strong>新秀首秀时间</strong><small>名单公示引发阵容猜测</small></div></li>
+            <li><span class="idx">5</span><div><strong>看台加开与信号升级</strong><small>观赛体验相关留言增多</small></div></li>
+            <li><span class="idx">6</span><div><strong>百米预赛顺风</strong><small>成绩对比与次轮预期</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="board">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Match Board</span>
+          <h2>赛况追踪榜</h2>
+          <p>以下为今日主要项目的进度与走势概览，数据随赛程推进更新。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>赛况追踪榜 · 统计截至今日 21:00（示意数据）</caption>
+          <thead>
+            <tr>
+              <th scope="col">项目</th>
+              <th scope="col">阶段</th>
+              <th scope="col">当前局分</th>
+              <th scope="col">走势</th>
+              <th scope="col">看点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>室内排球</td>
+              <td>半决赛第三回合</td>
+              <td><span class="num">2 : 2</span></td>
+              <td class="trend-up">▲ 上升</td>
+              <td>加时拦网封堵</td>
+            </tr>
+            <tr>
+              <td>篮球对抗赛</td>
+              <td>八强战</td>
+              <td><span class="num">71 : 69</span></td>
+              <td class="trend-up">▲ 胶着</td>
+              <td>挡拆后换防选择</td>
+            </tr>
+            <tr>
+              <td>田径百米</td>
+              <td>预赛</td>
+              <td><span class="num">六组完赛</span></td>
+              <td class="trend-up">▲ 顺风</td>
+              <td>起跑反应集中</td>
+            </tr>
+            <tr>
+              <td>混合接力</td>
+              <td>热身阶段</td>
+              <td><span class="num">待开赛</span></td>
+              <td class="trend-down">▼ 观望</td>
+              <td>交接棒区调整</td>
+            </tr>
+            <tr>
+              <td>城市邀请赛</td>
+              <td>小组第二轮</td>
+              <td><span class="num">进行中</span></td>
+              <td class="trend-up">▲ 升温</td>
+              <td>看台加开</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="experts">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Review Team</span>
+          <h2>赛事点评团</h2>
+          <p>点评团成员长期跟随各项目赛事，从技术、赛务与观赛体验三个角度给出即时解读。</p>
+        </div>
+      </div>
+      <div class="experts">
+        <article class="expert">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="技术分析方向的赛事点评员肖像" loading="lazy">
+          <h3>陈曦</h3>
+          <div class="role">技术分析</div>
+          <p>专注回合结构与战术执行，擅长从暂停前后两三个回合的变化里拆解教练意图，把复杂战术说得清楚易懂。</p>
+        </article>
+        <article class="expert">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="赛务规则方向的赛事点评员肖像" loading="lazy">
+          <h3>顾明远</h3>
+          <div class="role">规则与赛务</div>
+          <p>长期追踪裁判判罚与赛务公告，习惯把规则条文与现场画面逐条对齐，帮助读者理解判罚逻辑。</p>
+        </article>
+        <article class="expert">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="选手心理与状态方向的赛事点评员肖像" loading="lazy">
+          <h3>林小满</h3>
+          <div class="role">人物与状态</div>
+          <p>关注选手赛前状态、伤情恢复与临场情绪，擅长在密集赛程中判断体能分配对结果的影响。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于实时爆料的常见疑问</h2>
+          <p>点击问题即可展开查看说明。</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爆料的更新频率是怎样的？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>赛程密集时段按分钟级刷新关键节点，包括开局、局间、暂停、换人与终场；非赛时段则以赛务公告和训练动态为主，保证每日大赛实时精彩爆料的信息连续，不出现长时间空白。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">未核实的线索会公开发布吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不会。所有线索先进入核实流程，需有现场信息、赛务公告或公开回放至少两方印证后才进入速递。对于仍在确认中的内容，我们会明确标注为待核实，而不作为定论呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">读者投稿的爆料如何处理？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>投稿经初审后由编辑组回访确认时间、地点与关键细节，确认无误再排入发布队列。涉及个人隐私或未成年人信息的内容一律不予采用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单数据与官方成绩有差异时怎么办？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>以官方最终公告为准。榜单用于呈现进度与走势，一旦官方成绩发布，我们会在同一条目内补充更正说明，保留更新记录以便读者追溯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>你在现场？欢迎加入爆料投稿</h2>
+          <p>拍下关键回合、记录赛后声音，或提供赛务通知线索，让更多关注每日大赛实时精彩爆料的读者第一时间看到真实赛场。</p>
+        </div>
+        <button class="btn btn-primary" id="openJoin" type="button">我要投稿</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大赛实时精彩爆料</h4>
+        <p style="font-size:.9rem;">聚焦赛场现场，追踪赛况变化，提供赛事新闻速递与专业点评，让每一次关键回合都被准确记录。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#flash">实时爆料速递</a><br>
+        <a href="#radar">热点雷达</a><br>
+        <a href="#board">赛况追踪榜</a><br>
+        <a href="#experts">赛事点评团</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#join">爆料投稿</a><br>
+        <a href="#faq">常见疑问</a><br>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛实时精彩爆料 · 赛事新闻速递与赛况追踪</span>
+      <span>内容仅供赛事资讯参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">爆料投稿入口</h3>
+    <p>请简要描述现场情况、发生时间与关键细节，编辑组会在核实后回复。</p>
+    <label for="joinText" style="position:absolute;left:-9999px;">投稿内容</label>
+    <textarea id="joinText" placeholder="例如：第三局加时阶段，主攻手救球后返场，现场记分牌显示…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeJoin" type="button">稍后再说</button>
+      <button class="btn btn-save" id="submitJoin" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var grid = document.getElementById('newsGrid');
+  var filterNote = document.getElementById('filterNote');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || (card.dataset.tag === currentTag);
+      var text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var queryOk = !q || text.indexOf(q) > -1;
+      var visible = tagOk && queryOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的爆料条目，试试更换关键词或切换标签。';
+      grid.appendChild(empty);
+      filterNote.textContent = '当前无匹配结果。';
+    }else{
+      filterNote.textContent = '标签：' + currentTag + (q ? '，关键词：' + searchInput.value.trim() : '') + '，共 ' + shown + ' 条爆料。';
+    }
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var num = like.querySelector('.num');
+      var liked = like.classList.toggle('liked');
+      var base = parseInt(like.dataset.count, 10);
+      num.textContent = liked ? base + 1 : base;
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var link = copy.dataset.link;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link); done(); });
+      }else{
+        fallbackCopy(link); done();
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 投稿弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var joinText = document.getElementById('joinText');
+  document.getElementById('openJoin').addEventListener('click', function(){
+    joinModal.classList.add('show');
+    joinText.focus();
+  });
+  document.getElementById('closeJoin').addEventListener('click', function(){
+    joinModal.classList.remove('show');
+  });
+  document.getElementById('submitJoin').addEventListener('click', function(){
+    if(joinText.value.trim().length < 8){
+      showToast('请至少填写 8 个字的线索描述');
+      return;
+    }
+    joinModal.classList.remove('show');
+    joinText.value = '';
+    showToast('投稿已提交，编辑组会尽快核实');
+  });
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) joinModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('show')){
+      joinModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
